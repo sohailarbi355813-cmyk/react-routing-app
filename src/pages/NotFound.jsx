@@ -11,7 +11,10 @@ export default function NotFound() {
       </p>
       <div className="actions">
         <Link to="/" className="btn btn-primary">
-          Go Back Home
+          Back to Home
+        </Link>
+        <Link to="/products" className="btn btn-secondary">
+          Browse Shop
         </Link>
       </div>
     </section>

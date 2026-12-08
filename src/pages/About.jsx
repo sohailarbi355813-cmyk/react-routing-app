@@ -2,36 +2,52 @@ export default function About() {
   return (
     <section>
       <div className="page-header">
-        <h1>About Me</h1>
+        <span className="tag">Our Story</span>
+        <h1>Designed for calm, uncluttered workspaces.</h1>
         <p className="lead">
-          I&apos;m a computer science student and frontend developer focused on
-          turning practical ideas into fast, well-structured web applications.
+          Northline started in 2023 with one goal: replace flimsy plastic desk
+          accessories with quiet, durable hardware you enjoy using every day.
         </p>
       </div>
 
       <div className="card-grid">
         <article className="card">
-          <h2>Core Stack</h2>
+          <h2>Precision Materials</h2>
           <p>
-            React, JavaScript (ES6+), HTML5, CSS3, Vite, and Git/GitHub for
-            version control and collaboration.
+            From CNC-milled aluminum stands to natural merino felt mats, every
+            piece is chosen for longevity and tactile feel.
           </p>
         </article>
 
         <article className="card">
-          <h2>How I Work</h2>
+          <h2>Repair-First Design</h2>
           <p>
-            I keep components small, prioritize readable code, and test layouts
-            across desktop and mobile breakpoints.
+            Hot-swappable switches, standard USB-C ports, and replaceable ear
+            pads mean your gear lasts years instead of months.
           </p>
         </article>
 
         <article className="card">
-          <h2>What&apos;s Next</h2>
+          <h2>Direct to You</h2>
           <p>
-            Currently exploring backend REST APIs, database modeling, and
-            full-stack deployment workflows.
+            We design in small batches and ship directly from our warehouse so
+            quality stays high without retail markups.
           </p>
+        </article>
+      </div>
+
+      <div className="card-grid" style={{ marginTop: '1.25rem' }}>
+        <article className="card">
+          <h3>40+ Countries</h3>
+          <p>Worldwide tracked shipping with local customs support.</p>
+        </article>
+        <article className="card">
+          <h3>15,000+ Customers</h3>
+          <p>Trusted by remote engineers, writers, and designers.</p>
+        </article>
+        <article className="card">
+          <h3>2-Year Coverage</h3>
+          <p>Fast support and replacement parts whenever you need them.</p>
         </article>
       </div>
     </section>
