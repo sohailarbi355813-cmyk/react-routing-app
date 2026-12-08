@@ -6,7 +6,7 @@ export default function Login() {
 
   function handleSubmit(e) {
     e.preventDefault();
-    const email = new FormData(e.target).get('email')?.toString().trim();
+    const email = e.target.elements.email.value.trim();
     setStatus(`Signed in as ${email}`);
     e.target.reset();
   }

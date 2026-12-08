@@ -5,7 +5,7 @@ export default function Contact() {
 
   function handleSubmit(e) {
     e.preventDefault();
-    const name = new FormData(e.target).get('name')?.toString().trim();
+    const name = e.target.elements.name.value.trim();
     setSent(name || 'there');
     e.target.reset();
   }
@@ -20,7 +20,7 @@ export default function Contact() {
         <textarea name="message" rows="3" placeholder="How can we help?" required />
         <button type="submit" className="btn btn-primary">Send Message</button>
       </form>
-      {sent && <p className="notice">Thanks, {sent}! We&apos;ll reply shortly.</p>}
+      {sent && <p className="notice">Thanks, {sent}! We'll reply shortly.</p>}
     </section>
   );
 }

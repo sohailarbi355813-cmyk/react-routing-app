@@ -6,7 +6,7 @@ export default function Register() {
 
   function handleSubmit(e) {
     e.preventDefault();
-    const name = new FormData(e.target).get('name')?.toString().trim();
+    const name = e.target.elements.name.value.trim();
     setStatus(`Account created for ${name || 'you'}!`);
     e.target.reset();
   }
