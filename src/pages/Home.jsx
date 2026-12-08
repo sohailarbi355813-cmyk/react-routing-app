@@ -4,45 +4,45 @@ export default function Home() {
   return (
     <section>
       <div className="page-header">
-        <span className="tag">Single Page Application</span>
-        <h1>Fast client-side routing with React Router</h1>
+        <span className="tag">Frontend Portfolio</span>
+        <h1>Building clean, practical web applications</h1>
         <p className="lead">
-          Click through the navigation links above and notice the URL updates
-          instantly without triggering a full browser refresh.
+          I design and build responsive interfaces, lightweight productivity
+          tools, and modern web experiences with a focus on everyday usability.
         </p>
 
         <div className="actions">
           <Link to="/projects" className="btn btn-primary">
-            Browse Projects
+            View My Work
           </Link>
-          <Link to="/about" className="btn btn-secondary">
-            How It Works
+          <Link to="/contact" className="btn btn-secondary">
+            Get in Touch
           </Link>
         </div>
       </div>
 
       <div className="card-grid">
         <article className="card">
-          <h3>Instant Transitions</h3>
+          <h3>Frontend Engineering</h3>
           <p>
-            Only the page component inside the main container swaps out when
-            you switch routes—the navbar and footer stay mounted.
+            Building responsive, component-driven interfaces with React, modern
+            JavaScript, and clean CSS.
           </p>
         </article>
 
         <article className="card">
-          <h3>Dynamic URLs</h3>
+          <h3>UI &amp; Usability</h3>
           <p>
-            Routes like <code>/projects/:id</code> read parameters straight
-            from the address bar using <code>useParams</code>.
+            Focusing on clear typography, intuitive navigation flows, and layouts
+            that feel natural on any screen size.
           </p>
         </article>
 
         <article className="card">
-          <h3>404 Fallback</h3>
+          <h3>API Integration</h3>
           <p>
-            Any unrecognized URL is caught by a wildcard route and displays a
-            clean Not Found screen instead of breaking.
+            Connecting web apps to external APIs with reliable loading, empty,
+            and error states for smooth user feedback.
           </p>
         </article>
       </div>

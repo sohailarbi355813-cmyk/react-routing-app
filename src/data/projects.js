@@ -6,7 +6,7 @@ export const projects = [
     summary:
       'A lightweight weekly task board to track coursework deadlines and exam prep.',
     details:
-      'Built as a single-page React utility with local storage persistence so tasks stay saved across browser refreshes without needing a backend.',
+      'An offline-friendly planner using local storage persistence so coursework tasks and deadlines stay saved across sessions without requiring an account.',
     stack: ['React', 'CSS Grid', 'LocalStorage'],
   },
   {

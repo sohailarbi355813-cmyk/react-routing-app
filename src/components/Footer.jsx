@@ -4,7 +4,7 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="container footer-inner">
-        <span>DevSpace &middot; React Router SPA Demo</span>
+        <span>&copy; 2026 DevSpace</span>
         <div className="footer-links">
           <Link to="/">Home</Link>
           <Link to="/about">About</Link>

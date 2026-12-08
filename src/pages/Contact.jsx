@@ -20,15 +20,16 @@ export default function Contact() {
       <div className="page-header">
         <h1>Contact</h1>
         <p className="lead">
-          Submitting this form updates React state without reloading the page.
+          Have a project idea, question, or want to collaborate? Send a quick
+          message below.
         </p>
       </div>
 
       <div className="form-card">
         {submittedName && (
           <div className="notice" role="status">
-            Thanks, {submittedName}! Your message has been recorded for this
-            demo session.
+            Thanks, {submittedName}! Your message has been received&mdash;I&apos;ll
+            get back to you soon.
           </div>
         )}
 

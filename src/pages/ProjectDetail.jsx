@@ -12,7 +12,7 @@ export default function ProjectDetail() {
       <section className="detail-box">
         <h1>Project not found</h1>
         <p className="lead">
-          No project matched the route parameter <code>{id}</code>.
+          Sorry, we couldn&apos;t find a project matching &ldquo;{id}&rdquo;.
         </p>
         <div className="actions">
           <Link to="/projects" className="btn btn-primary">

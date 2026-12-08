@@ -7,8 +7,8 @@ export default function Projects() {
       <div className="page-header">
         <h1>Projects</h1>
         <p className="lead">
-          Select any project below to test dynamic route parameters (
-          <code>/projects/:id</code>).
+          A collection of recent web apps exploring UI design, state management,
+          and external APIs.
         </p>
       </div>
 
