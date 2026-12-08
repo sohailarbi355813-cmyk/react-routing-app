@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { products } from '../data/products';
+import { products } from '../../data/products';
 
 export default function ProductDetail({ onAdd }) {
   const { id } = useParams();

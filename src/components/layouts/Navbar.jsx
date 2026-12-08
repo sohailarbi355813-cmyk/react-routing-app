@@ -12,6 +12,8 @@ export default function Navbar({ bagCount }) {
           <NavLink to="/products" className={cls}>Shop</NavLink>
           <NavLink to="/about" className={cls}>About</NavLink>
           <NavLink to="/contact" className={cls}>Contact</NavLink>
+          <NavLink to="/login" className={cls}>Sign In</NavLink>
+          <NavLink to="/register" className={cls}>Sign Up</NavLink>
           <Link to="/products" className="bag">Bag ({bagCount})</Link>
         </nav>
       </div>
